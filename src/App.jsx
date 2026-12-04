@@ -389,6 +389,14 @@ query = "SELECT * FROM users WHERE id = " + user_id`
         </div>
       </div>
 
+      <div style={S.privacyWarning}>
+        <span>⚠️</span>
+        <span>
+          Code is sent to Groq's API for analysis.
+          Do not paste confidential or proprietary code.
+        </span>
+      </div>
+
       <style>{`
         @keyframes spin { to { transform: rotate(360deg); } }
         @keyframes popIn { from { opacity:0; transform:scale(0.95) translateY(6px); } to { opacity:1; transform:none; } }
@@ -467,8 +475,24 @@ const S = {
   codeFix:{ background:"#020a04", border:"1px solid #1a3020", borderRadius:5, padding:"7px 9px", marginTop:6, position:"relative" },
   copyBtn:{ position:"absolute", top:5, right:6, background:"#0a2010", border:"1px solid #1a3020", color:"#00e5c3", fontSize:9, padding:"2px 6px", borderRadius:4, cursor:"pointer" },
   bugActs:{ display:"flex", gap:5, padding:"0 10px 9px", alignItems:"center" },
-  actBtn:{ fontSize:10, padding:"4px 10px", borderRadius:6, border:"1px solid #1e2d40", background:"transparent", color:"#64748b", cursor:"pointer", transition:"all 0.15s" },
+  actBtn:{ fontSize:10, padding:"4px 10px", borderRadius:6, background:"transparent", border:"1px solid #1e2d40", color:"#64748b", cursor:"pointer", transition:"all 0.15s" },
   scanBar:{ display:"flex", alignItems:"center", gap:10, padding:"9px 14px", background:"#050c16", borderTop:"1px solid #1e2d40" },
   scanTrack:{ flex:1, height:2, background:"#1e2d40", borderRadius:2, overflow:"hidden" },
   scanFill:{ height:"100%", background:"#00e5c3", borderRadius:2, animation:"scanBar 1.2s ease-in-out infinite" },
+
+  privacyWarning:{
+    display:"flex",
+    alignItems:"center",
+    justifyContent:"center",
+    gap:10,
+    padding:"14px 20px",
+    background:"#0a0f1a",
+    borderTop:"1px solid #1e2d40",
+    color:"#ffb83f",
+    fontSize:12,
+    textAlign:"center",
+    lineHeight:1.6,
+    marginTop:"auto",
+    flexShrink:0
+  },
 };
